@@ -1,0 +1,28 @@
+{
+  "name": "react_project",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000R\u0000e\u0000f\u0000r\u0000e\u0000s\u0000h\u0000\r\u0000 \u0000\r\u0000 \u0000U\u0000s\u0000e\u0000d\u0000 \u0000t\u0000o\u0000 \u0000d\u0000e\u0000v\u0000e\u0000l\u0000o\u0000p\u0000\r\u0000 \u0000\r\u0000 \u00001\u0000.\u0000 \u0000R\u0000e\u0000a\u0000c\u0000t\u0000 \u0000\r\u0000 \u00002\u0000.\u0000 \u0000R\u0000e\u0000d\u0000u\u0000x\u0000\r\u0000 \u00003\u0000.\u0000 \u0000t\u0000a\u0000i\u0000l\u0000w\u0000i\u0000n\u0000d\u0000\r\u0000 \u00004\u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.3",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-react": "^7.27.1",
+    "babel-loader": "^10.0.0",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.4",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.101.3",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  }
+}

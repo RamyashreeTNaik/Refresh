@@ -1,0 +1,4 @@
+//This tells Babel how to convert modern JS + JSX:
+{
+  "presets": ["@babel/preset-env", "@babel/preset-react"]
+}
